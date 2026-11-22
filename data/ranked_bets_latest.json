@@ -1,6 +1,6 @@
 {
   "version": "V167",
-  "generated_utc": "2026-11-22T20:42:33.087643+00:00",
+  "generated_utc": "2026-11-22T21:40:09.529349+00:00",
   "filter": "NFL or CFB with at least one Power Four team, including Notre Dame",
   "ranking_method": "Absolute model-market difference in points",
   "games_compared": 53,
@@ -136,24 +136,6 @@
       "rank": 7
     },
     {
-      "event_id": "401856877",
-      "league": "CFB",
-      "away": "Kansas Jayhawks",
-      "home": "Oklahoma State Cowboys",
-      "kickoff_utc": "2026-11-28T23:15Z",
-      "odds_provider": "DraftKings",
-      "status": "RESEARCH_ONLY",
-      "odds_verified_live": false,
-      "verified_for_betting": false,
-      "calibrated_probability": null,
-      "market": "TOTAL",
-      "selection": "UNDER",
-      "selection_line": 67.5,
-      "model_total": 60.1,
-      "edge_points": 7.4,
-      "rank": 8
-    },
-    {
       "event_id": "401856876",
       "league": "CFB",
       "away": "Cincinnati Bearcats",
@@ -166,10 +148,10 @@
       "calibrated_probability": null,
       "market": "SPREAD",
       "selection": "Cincinnati Bearcats",
-      "selection_line": 14.0,
+      "selection_line": 14.5,
       "model_home_spread": -6.7,
-      "edge_points": 7.3,
-      "rank": 9
+      "edge_points": 7.8,
+      "rank": 8
     },
     {
       "event_id": "401858541",
@@ -187,6 +169,24 @@
       "selection_line": 13.5,
       "model_home_spread": -6.2,
       "edge_points": 7.3,
+      "rank": 9
+    },
+    {
+      "event_id": "401856757",
+      "league": "CFB",
+      "away": "Auburn Tigers",
+      "home": "Alabama Crimson Tide",
+      "kickoff_utc": "2026-11-29T00:30Z",
+      "odds_provider": "DraftKings",
+      "status": "RESEARCH_ONLY",
+      "odds_verified_live": false,
+      "verified_for_betting": false,
+      "calibrated_probability": null,
+      "market": "TOTAL",
+      "selection": "OVER",
+      "selection_line": 49.5,
+      "model_total": 56.6,
+      "edge_points": 7.1,
       "rank": 10
     }
   ]
