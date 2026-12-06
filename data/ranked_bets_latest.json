@@ -1,9 +1,9 @@
 {
   "version": "V167",
-  "generated_utc": "2026-12-06T04:12:19.944902+00:00",
+  "generated_utc": "2026-12-06T23:09:34.617689+00:00",
   "filter": "NFL or CFB with at least one Power Four team, including Notre Dame",
   "ranking_method": "Absolute model-market difference in points",
-  "games_compared": 2,
+  "games_compared": 1,
   "eligible_games": 0,
   "opportunities_found": 0,
   "calibrated": false,
