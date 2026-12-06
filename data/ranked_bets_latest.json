@@ -1,49 +1,12 @@
 {
   "version": "V167",
-  "generated_utc": "2026-12-05T22:58:34.386627+00:00",
+  "generated_utc": "2026-12-06T01:13:57.389101+00:00",
   "filter": "NFL or CFB with at least one Power Four team, including Notre Dame",
   "ranking_method": "Absolute model-market difference in points",
-  "games_compared": 5,
-  "eligible_games": 3,
-  "opportunities_found": 2,
+  "games_compared": 2,
+  "eligible_games": 0,
+  "opportunities_found": 0,
   "calibrated": false,
   "official_picks": [],
-  "top_opportunities": [
-    {
-      "event_id": "401869534",
-      "league": "CFB",
-      "away": "UCLA Bruins",
-      "home": "Indiana Hoosiers",
-      "kickoff_utc": "2026-12-06T01:00Z",
-      "odds_provider": "DraftKings",
-      "status": "RESEARCH_ONLY",
-      "odds_verified_live": false,
-      "verified_for_betting": false,
-      "calibrated_probability": null,
-      "market": "SPREAD",
-      "selection": "UCLA Bruins",
-      "selection_line": 14.0,
-      "model_home_spread": -1.6,
-      "edge_points": 12.4,
-      "rank": 1
-    },
-    {
-      "event_id": "401869534",
-      "league": "CFB",
-      "away": "UCLA Bruins",
-      "home": "Indiana Hoosiers",
-      "kickoff_utc": "2026-12-06T01:00Z",
-      "odds_provider": "DraftKings",
-      "status": "RESEARCH_ONLY",
-      "odds_verified_live": false,
-      "verified_for_betting": false,
-      "calibrated_probability": null,
-      "market": "TOTAL",
-      "selection": "OVER",
-      "selection_line": 40.5,
-      "model_total": 45.2,
-      "edge_points": 4.7,
-      "rank": 2
-    }
-  ]
+  "top_opportunities": []
 }
