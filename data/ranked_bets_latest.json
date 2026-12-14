@@ -1,6 +1,6 @@
 {
   "version": "V167",
-  "generated_utc": "2026-12-13T10:14:00.187302+00:00",
+  "generated_utc": "2026-12-14T07:01:17.410617+00:00",
   "filter": "NFL or CFB with at least one Power Four team, including Notre Dame",
   "ranking_method": "Absolute model-market difference in points",
   "games_compared": 47,
@@ -22,9 +22,9 @@
       "calibrated_probability": null,
       "market": "SPREAD",
       "selection": "Boise State Broncos",
-      "selection_line": 20.5,
+      "selection_line": 18.5,
       "model_home_spread": -1.5,
-      "edge_points": 19.0,
+      "edge_points": 17.0,
       "rank": 1
     },
     {
@@ -154,6 +154,24 @@
       "rank": 8
     },
     {
+      "event_id": "401874406",
+      "league": "CFB",
+      "away": "Cincinnati Bearcats",
+      "home": "Alabama Crimson Tide",
+      "kickoff_utc": "2026-12-18T19:30Z",
+      "odds_provider": "DraftKings",
+      "status": "RESEARCH_ONLY",
+      "odds_verified_live": false,
+      "verified_for_betting": false,
+      "calibrated_probability": null,
+      "market": "SPREAD",
+      "selection": "Cincinnati Bearcats",
+      "selection_line": 14.0,
+      "model_home_spread": -6.0,
+      "edge_points": 8.0,
+      "rank": 9
+    },
+    {
       "event_id": "401874432",
       "league": "CFB",
       "away": "Oklahoma Sooners",
@@ -169,24 +187,6 @@
       "selection_line": 37.5,
       "model_total": 45.5,
       "edge_points": 8.0,
-      "rank": 9
-    },
-    {
-      "event_id": "401874406",
-      "league": "CFB",
-      "away": "Cincinnati Bearcats",
-      "home": "Alabama Crimson Tide",
-      "kickoff_utc": "2026-12-18T19:30Z",
-      "odds_provider": "DraftKings",
-      "status": "RESEARCH_ONLY",
-      "odds_verified_live": false,
-      "verified_for_betting": false,
-      "calibrated_probability": null,
-      "market": "SPREAD",
-      "selection": "Cincinnati Bearcats",
-      "selection_line": 13.5,
-      "model_home_spread": -6.0,
-      "edge_points": 7.5,
       "rank": 10
     }
   ]
