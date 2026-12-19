@@ -1,39 +1,21 @@
 {
   "version": "V167",
-  "generated_utc": "2026-12-19T20:03:35.394394+00:00",
+  "generated_utc": "2026-12-19T22:30:04.554459+00:00",
   "filter": "NFL or CFB with at least one Power Four team, including Notre Dame",
   "ranking_method": "Absolute model-market difference in points",
   "games_compared": 3,
   "eligible_games": 3,
-  "opportunities_found": 4,
+  "opportunities_found": 2,
   "calibrated": false,
   "official_picks": [],
   "top_opportunities": [
-    {
-      "event_id": "401874297",
-      "league": "CFB",
-      "away": "Boise State Broncos",
-      "home": "Texas Longhorns",
-      "kickoff_utc": "2026-12-19T20:30Z",
-      "odds_provider": "Draft Kings",
-      "status": "RESEARCH_ONLY",
-      "odds_verified_live": false,
-      "verified_for_betting": false,
-      "calibrated_probability": null,
-      "market": "SPREAD",
-      "selection": "Boise State Broncos",
-      "selection_line": 18.5,
-      "model_home_spread": -1.5,
-      "edge_points": 17.0,
-      "rank": 1
-    },
     {
       "event_id": "401874298",
       "league": "CFB",
       "away": "Texas Tech Red Raiders",
       "home": "Miami Hurricanes",
       "kickoff_utc": "2026-12-20T00:30Z",
-      "odds_provider": "Draft Kings",
+      "odds_provider": "DraftKings",
       "status": "RESEARCH_ONLY",
       "odds_verified_live": false,
       "verified_for_betting": false,
@@ -43,25 +25,7 @@
       "selection_line": 61.5,
       "model_total": 58.6,
       "edge_points": 2.9,
-      "rank": 2
-    },
-    {
-      "event_id": "401874297",
-      "league": "CFB",
-      "away": "Boise State Broncos",
-      "home": "Texas Longhorns",
-      "kickoff_utc": "2026-12-19T20:30Z",
-      "odds_provider": "Draft Kings",
-      "status": "RESEARCH_ONLY",
-      "odds_verified_live": false,
-      "verified_for_betting": false,
-      "calibrated_probability": null,
-      "market": "TOTAL",
-      "selection": "OVER",
-      "selection_line": 51.5,
-      "model_total": 54.1,
-      "edge_points": 2.6,
-      "rank": 3
+      "rank": 1
     },
     {
       "event_id": "401874298",
@@ -69,17 +33,17 @@
       "away": "Texas Tech Red Raiders",
       "home": "Miami Hurricanes",
       "kickoff_utc": "2026-12-20T00:30Z",
-      "odds_provider": "Draft Kings",
+      "odds_provider": "DraftKings",
       "status": "RESEARCH_ONLY",
       "odds_verified_live": false,
       "verified_for_betting": false,
       "calibrated_probability": null,
       "market": "SPREAD",
       "selection": "Texas Tech Red Raiders",
-      "selection_line": 7.5,
+      "selection_line": 8.5,
       "model_home_spread": -5.7,
-      "edge_points": 1.8,
-      "rank": 4
+      "edge_points": 2.8,
+      "rank": 2
     }
   ]
 }
