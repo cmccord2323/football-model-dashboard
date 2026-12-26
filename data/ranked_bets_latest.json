@@ -1,11 +1,11 @@
 {
   "version": "V167",
-  "generated_utc": "2026-12-26T20:41:17.050818+00:00",
+  "generated_utc": "2026-12-26T23:00:01.734464+00:00",
   "filter": "NFL or CFB with at least one Power Four team, including Notre Dame",
   "ranking_method": "Absolute model-market difference in points",
   "games_compared": 5,
   "eligible_games": 4,
-  "opportunities_found": 4,
+  "opportunities_found": 2,
   "calibrated": false,
   "official_picks": [],
   "top_opportunities": [
@@ -15,7 +15,7 @@
       "away": "Minnesota Golden Gophers",
       "home": "UCF Knights",
       "kickoff_utc": "2026-12-27T00:30Z",
-      "odds_provider": "Draft Kings",
+      "odds_provider": "DraftKings",
       "status": "RESEARCH_ONLY",
       "odds_verified_live": false,
       "verified_for_betting": false,
@@ -28,48 +28,12 @@
       "rank": 1
     },
     {
-      "event_id": "401874419",
-      "league": "CFB",
-      "away": "Illinois Fighting Illini",
-      "home": "North Carolina Tar Heels",
-      "kickoff_utc": "2026-12-26T20:30Z",
-      "odds_provider": "Draft Kings",
-      "status": "RESEARCH_ONLY",
-      "odds_verified_live": false,
-      "verified_for_betting": false,
-      "calibrated_probability": null,
-      "market": "SPREAD",
-      "selection": "Illinois Fighting Illini",
-      "selection_line": 8.5,
-      "model_home_spread": -1.0,
-      "edge_points": 7.5,
-      "rank": 2
-    },
-    {
-      "event_id": "401874419",
-      "league": "CFB",
-      "away": "Illinois Fighting Illini",
-      "home": "North Carolina Tar Heels",
-      "kickoff_utc": "2026-12-26T20:30Z",
-      "odds_provider": "Draft Kings",
-      "status": "RESEARCH_ONLY",
-      "odds_verified_live": false,
-      "verified_for_betting": false,
-      "calibrated_probability": null,
-      "market": "TOTAL",
-      "selection": "OVER",
-      "selection_line": 45.5,
-      "model_total": 50.3,
-      "edge_points": 4.8,
-      "rank": 3
-    },
-    {
       "event_id": "401874422",
       "league": "CFB",
       "away": "Minnesota Golden Gophers",
       "home": "UCF Knights",
       "kickoff_utc": "2026-12-27T00:30Z",
-      "odds_provider": "Draft Kings",
+      "odds_provider": "DraftKings",
       "status": "RESEARCH_ONLY",
       "odds_verified_live": false,
       "verified_for_betting": false,
@@ -79,7 +43,7 @@
       "selection_line": 3.0,
       "model_home_spread": -1.5,
       "edge_points": 1.5,
-      "rank": 4
+      "rank": 2
     }
   ]
 }
